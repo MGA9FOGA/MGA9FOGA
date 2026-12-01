@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Dominik
 
-<!--
-**MGA9FOGA/MGA9FOGA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game programmer focused on C++ and Unreal Engine. BSc in Games Programming (SAE 
+Institute Bochum), based in Germany. Before moving into games, 
+I trained and worked as an industrial electronics technician.
 
-Here are some ideas to get you started:
+Open to entry-level Game Developer roles (C++, Unreal Engine).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured projects
+
+LLM-driven NPC system
+Bachelor thesis A village simulation in Unreal Engine 5.5 where NPCs are 
+driven by local LLMs running through llama.cpp. NPCs plan, talk and react 
+using grammar-constrained JSON output; an ECS layer decides what to do and
+Behavior Trees execute it. Includes a sympathy-based village economy, 
+LLM-generated quests and C++ UI panels.
+
+ASP
+
+Tech
+Languages: C++
+Engine and tools: Unreal Engine 5.5 (C++, Behavior Trees, NavMesh, UMG), Visual Studio, Git
+AI and inference: llama.cpp (Vulkan backend), local LLM integration, multithreaded worker design
+Currently exploring
+
+Game engine architecture and low-level C++ (memory management, data-oriented design, DirectX 11 / Vulkan).
+
+Contact
+Email: dominikfilp20@gmail.com
+LinkedIn: https://www.linkedin.com/in/dominik-filp-0386a0373/
